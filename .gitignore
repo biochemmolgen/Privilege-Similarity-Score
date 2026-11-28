@@ -1,0 +1,33 @@
+# Research data pending redistribution review
+data/
+
+# Thesis documents pending publication review
+thesis/
+
+# R environment
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python environment
+__pycache__/
+.venv/
+*.pyc
+
+# Temporary and backup files
+*.log
+*.bak
+*.bak-*
+*.tmp
+
+# Large biological datasets
+*.h5ad
+*.h5seurat
+*.rds
+*.fastq
+*.bam
+*.zip
+
+# Credentials
+.env
+.env.*

@@ -1,0 +1,20 @@
+# New example configuration, not the archived thesis configuration.
+# Paths are relative to the current working directory (repository root).
+paths:
+  gtex_tpm: data/gtex_expression.gct
+  gtex_samples: data/gtex_sample_metadata.tsv
+  hpa_rna_samples: data/hpa_rna_samples.tsv
+  proteinatlas: data/proteinatlas.tsv
+  paxdb: data/paxdb_protein.tsv
+  gtex_n_samples: 200 # exploratory first-200 sample selection; change deliberately
+  gtex_chunksize: 2000
+chunk_rows: 1000
+thresholds:
+  ntpm_detect: 1.0
+tissue_map:
+  liver: [Liver]
+  kidney: [Kidney - Cortex]
+  heart: [Heart - Left Ventricle, Heart - Atrial Appendage]
+  lung: [Lung]
+output:
+  dir: outputs/aim1

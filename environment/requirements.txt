@@ -1,0 +1,6 @@
+# Core Python dependencies for the two GTEx scripts and candidate integration.
+# Exact original research versions have not been recovered.
+pandas
+numpy
+PyYAML
+# Optional integration branches: see dependencies.md.
